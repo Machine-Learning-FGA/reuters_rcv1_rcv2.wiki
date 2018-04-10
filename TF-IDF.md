@@ -8,7 +8,7 @@ O **Term-Frequency ou Frequência do Termo**, mede a frequência de um termo em 
 
 ## IDF: Inverse Document Frequency
 O **Inverse Document Frequency ou Inverso da Frequência nos Documentos** mede o quão importante o termo é para o texto. Cumpre o papel de reduzir a relevância de palavras comuns como "um", "uma", "os", e aumentar a relevância de palavras mais raras. É o logaritmo da razão entre o número total de documentos e o numero de documentos nos quais um termo aparece.  
-```IDF(t)  = log(Numero total de documentos) / (Número de documentos nos quais t aparece).```
+```IDF(t)  = log(Número total de documentos) / (Número de documentos nos quais t aparece).```
 
 ## TF-IDF
 O **TF** é utilizado em conjunto com o **IDF** para aumentar a relevância de uma palavra à medida que a ocorrência dela aumenta num texto. Mas ao mesmo tempo equilibrar a relevância de palavras muito frequentes que também não são raras no conjunto total de textos.  
@@ -20,4 +20,7 @@ Suponha que a palavra **Aprendizado** apareça 5 vezes em um texto de 100 palavr
 Suponha também que num conjunto de 1000000 de textos observados a palavra **Aprendizado** apareça em 1000 desses textos.  
 ```IDF = log(1000000/1000) = 3```  
 Logo,  
-```TF-IDF = 0.05 * 3 = 0.15```
+```TF-IDF = 0.05 * 3 = 0.15```  
+
+### Referência:  
+http://www.tfidf.com/
