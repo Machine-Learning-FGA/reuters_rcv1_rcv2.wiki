@@ -1,5 +1,5 @@
 
-# *Informações dos componentes da equipe*
+# **Informações dos membros da equipe**
 
 |Nome|E-mail|GitHub|
 |----|------|------|
