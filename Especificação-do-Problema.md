@@ -22,7 +22,7 @@ Assim é aplicado aos demais diretórios.
 
 Cada arquivo possui as características de um documento por linha. Está no formato similiar ao **SVM LIGHT**. 
 
-Cada linha do documento possui a categoria do texto, *label*, e várias *features* indexadas de forma ascendente. As *features* são números obtidos através estatística [TF-IDF](https://github.com/Machine-Learning-FGA/reuters_rcv1_rcv2/wiki/TF-IDF).
+Cada linha do documento possui a categoria do texto, *label*, e várias *features* indexadas de forma ascendente. As *features* são números obtidos através da estatística [TF-IDF](https://github.com/Machine-Learning-FGA/reuters_rcv1_rcv2/wiki/TF-IDF).
 
 Os textos podem pertencer a 6 categorias diferentes:
 
