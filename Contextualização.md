@@ -13,3 +13,8 @@ Em 2000, **Reuters** disponibilizou uma grande coleção de reportagens para uso
 ## RCV2
 
 Essa coleção, conhecida como *Reuters Corpus Volume 2 (RCV2)*, foi criada no mesmo período da RCV1. É uma coleção escrita em 13 idiomas (Dutch, French, German, Chinese, Japanese, Russian, Portuguese, Spanish, Latin American Spanish, Italian, Danish, Norwegian, and Swedish) e possui mais de 487 mil reportagens.
+
+# Referências
+
+* [Reuters Corpora](https://trec.nist.gov/data/reuters/reuters.html)
+* [Artigo sobre RCV1](http://jmlr.csail.mit.edu/papers/volume5/lewis04a/lewis04a.pdf)
